@@ -1,0 +1,11 @@
+{
+  "id": "escape-task",
+  "name": "逃跑实验（Worker）",
+  "version": "1.0.0",
+  "runtime": {
+    "target": "worker",
+    "entry": "/src/experiments/escape_task/worker.ts",
+    "tickRate": 60
+  },
+  "io": { "outputChannels": ["canvas"] }
+}

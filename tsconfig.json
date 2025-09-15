@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",          // ← Vite/ESM 推荐
+    "jsx": "react-jsx",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,                    // ← 降噪（第三方类型冲突时很有用）
+    "baseUrl": ".",                          // ← 可选，方便配置路径别名
+    "paths": { "@/*": ["src/*"] },           // ← 可选，配合 vite.config.ts 的别名
+    "types": ["vite/client"]                 // ← 让 TS 识别 import.meta、glob 等
+  },
+  "include": ["src"]
+}
